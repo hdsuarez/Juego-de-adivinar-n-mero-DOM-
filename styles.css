@@ -1,0 +1,54 @@
+/* Estilos para TODO el cuerpo de la página */
+body {
+
+    /* Cambia la fuente del texto a Arial.
+       Si Arial no existe, usa una fuente sans-serif */
+    font-family: Arial, sans-serif;
+
+    /* Convierte el body en un contenedor flexible (Flexbox) */
+    display: flex;
+
+    /* Centra horizontalmente el contenido */
+    justify-content: center;
+
+    /* Separa el contenido 50px desde arriba */
+    margin-top: 50px;
+}
+/* Estilos para el contenedor del juego */
+.juego {
+
+    /* Dibuja un borde gris claro alrededor del juego */
+    border: 1px solid #ccc;
+
+    /* Agrega espacio interno entre el borde y el contenido */
+    padding: 20px;
+
+    /* Define un ancho fijo de 250px */
+    width: 250px;
+
+    /* Centra el texto dentro del contenedor */
+    text-align: center;
+}
+/* Estilos para el elemento que tenga id="mensaje" */
+#mensaje {
+
+    /* Hace el texto más grueso (negrita) */
+    font-weight: bold;
+
+    /* Margen arriba y abajo de 10px,
+       margen izquierdo y derecho de 0 */
+    margin: 10px 0;
+}
+/* Estilos para los elementos con class="correcto" */
+.correcto {
+
+    /* Cambia el color del texto a verde */
+    color: green;
+}
+/* Estilos para los elementos con class="error" */
+.error {
+
+    /* Cambia el color del texto a rojo */
+    color: red;
+}
+

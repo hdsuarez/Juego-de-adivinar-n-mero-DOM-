@@ -1,0 +1,29 @@
+<!--CREAMOS LA INTERFAZ DEL USUARIO-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Adivina el número</title>
+    <link rel="stylesheet" href="styles.css"> <!--este es el enlace que conecta al css-->
+</head>
+<body>
+  <!--CLASS=es una etiqueta (nombre) que le pones a uno o varios elementos HTML-->
+  <!--Un id es un identificador único que se le da a un solo elemento HTML.-->
+  <!--Un div es un contenedor.-->
+    <div class="juego"> <!--“Este div pertenece a la clase llamada juego. Este se conecta con css para darle estilos. -->
+        <h1>Adivina el número</h1> 
+
+        <p>Estoy pensando un número del 1 al 10</p>
+
+        <input type="number" id="entrada" min="1" max="10"> <!--“Este div tiene el identificador llamado entrada.”-->
+        <button id="intentar">Intentar</button> <!--“Este div tiene el identificador llamado intentar.”-->
+
+        <p id="mensaje"></p> <!--“Este div tiene el identificador llamado mensaje. ”-->
+
+        <button id="reiniciar">Reiniciar juego</button> <!--“Este div tiene el identificador llamado reiniciar.”-->
+    </div>
+
+    <script src="script.js"></script> <!--este es el enlace que conecta al js-->
+</body>
+</html>
